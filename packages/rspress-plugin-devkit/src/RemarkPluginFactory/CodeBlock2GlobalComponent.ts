@@ -35,6 +35,7 @@ export class RemarkCodeBlockToGlobalComponentPluginFactory extends RemarkPluginF
                 1,
                 // @ts-expect-error
                 MdxJsxElementFactory.createMdxJsxFlowElementNode(code.value, {
+                  meta: code.meta,
                   componentName: getComponentName(componentPath),
                   propsProvider,
                   childrenProvider,

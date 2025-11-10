@@ -8,6 +8,7 @@ import type { MdxJsxFlowElement } from 'mdast-util-mdx-jsx';
 import type { MdxjsEsm } from 'mdast-util-mdxjs-esm';
 
 export interface ComponentRegistration<ComponentMetaProvider = any> {
+  meta?: string | undefined | null;
   componentName: string;
   propsProvider?: (input: ComponentMetaProvider) => Dictionary<unknown>;
   childrenProvider?: (input: ComponentMetaProvider) => Content[];
